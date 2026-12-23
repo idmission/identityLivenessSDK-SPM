@@ -27,8 +27,8 @@ let package = Package(
         ),
 
         // --- Binary Targets (Liveness) ---
-        .binaryTarget(name: "IDentityLivenessSDK", url: "https://github.com/idmission/ios-sdk-releases/releases/download/liveness-11.1.19.2.5/IDentityLivenessSDK.zip", checksum: "fb111d5ce2efaeac052a79e62cd2b636a1356e25d736f7831249ff55defcf5c3"),
-        .binaryTarget(name: "SelfieCaptureLiveness", url: "https://github.com/idmission/ios-sdk-releases/releases/download/liveness-11.1.19.2.5/SelfieCaptureLiveness.zip", checksum: "fab4b32cb376ade81500a2ccc666e6ea57c22b4746a4028323f54a2ab77df01f"),
-        .binaryTarget(name: "IDentityLivenessModels", url: "https://github.com/idmission/ios-sdk-releases/releases/download/liveness-11.1.19.2.5/IDentityLivenessModels.zip", checksum: "7235207428c6f27bb10f416e8fc73dd3fd2b285ad79e151d32cee307726aae5e")
+        .binaryTarget(name: "IDentityLivenessSDK", url: "https://github.com/idmission/ios-sdk-releases/releases/download/liveness-11.1.25.2.1/IDentityLivenessSDK.zip", checksum: "ed10e2e982e02fc7dc944288c965914f64ac9e373f9a11a257f9342916d8a0e6"),
+        .binaryTarget(name: "SelfieCaptureLiveness", url: "https://github.com/idmission/ios-sdk-releases/releases/download/liveness-11.1.25.2.1/SelfieCaptureLiveness.zip", checksum: "5affbf65a6858b7d1f7935e593202105b12302fa12825dceee3aba82ddb7888e"),
+        .binaryTarget(name: "IDentityLivenessModels", url: "https://github.com/idmission/ios-sdk-releases/releases/download/liveness-11.1.25.2.1/IDentityLivenessModels.zip", checksum: "8dec69e7c86020e7710eb3cc9d49903fae2f025f2d4fe6e217eb2cdf75225317")
     ]
 )
